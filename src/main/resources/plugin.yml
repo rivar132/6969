@@ -1,0 +1,15 @@
+name: CommandGate
+version: 1.0.0
+main: dev.commandgate.CommandGatePlugin
+api-version: '1.21.11'
+description: GUI to grant players specific commands (vanilla or plugin) via presets.
+commands:
+  commandgate:
+    description: Open the CommandGate admin GUI
+    aliases: [cg]
+    usage: /cg [player <name> | reload]
+    permission: commandgate.admin
+permissions:
+  commandgate.admin:
+    description: Use the CommandGate GUI
+    default: op

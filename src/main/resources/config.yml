@@ -1,0 +1,35 @@
+# Commands shown in the GUI "catalog" (max 45). Each entry is a RULE: it matches
+# any command that starts with these words.
+#   "gamemode creative"  -> allows /gamemode creative (and /gamemode creative <player>)
+#   "gamemode"           -> allows every /gamemode variant
+# Custom plugin commands work too, e.g. "home", "spawn", "warp".
+catalog:
+  - gamemode creative
+  - gamemode survival
+  - gamemode adventure
+  - gamemode spectator
+  - give
+  - clear
+  - effect
+  - enchant
+  - xp
+  - kill
+  - tp
+  - teleport
+  - time set day
+  - time set night
+  - weather clear
+  - weather rain
+  - difficulty
+  - spawnpoint
+  - setworldspawn
+  - kick
+  - ban
+  - pardon
+  - whitelist
+  - say
+  - summon
+  - fill
+  - setblock
+  - home
+  - spawn
